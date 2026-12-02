@@ -1,0 +1,26 @@
+.container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
+.counter,
+.reset {
+	max-width: 10rem;
+	font-size: 1rem;
+	padding: 0.5rem 1rem;
+	border-radius: 1rem;
+	color: var(--accent);
+	background: var(--accent-bg);
+	border: 2px solid transparent;
+	transition: border-color 0.3s;
+	margin: 1rem;
+
+	&:hover {
+		border-color: var(--accent-border);
+	}
+	&:focus-visible {
+		outline: 2px solid var(--accent);
+		outline-offset: 2px;
+	}
+}
